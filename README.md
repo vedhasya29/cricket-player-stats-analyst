@@ -2,7 +2,7 @@
 
 A stat-backed cricket analytics dashboard built with **Python, Streamlit, Pandas, Plotly, and the Groq API**. Upload a cricket statistics CSV (or explore the bundled synthetic sample dataset) to browse format-wise leaderboards, ask plain-English questions translated into validated Pandas filters, compare any two players with interactive charts, and generate grounded match-preview notes within 150 words.
 
-> **Live App Link:** *Pending Streamlit Community Cloud deployment (see Deployment section below).*
+> **Live App Link:** https://cricket-player-stats-analyst-vedhasya.streamlit.app/
 
 ---
 
