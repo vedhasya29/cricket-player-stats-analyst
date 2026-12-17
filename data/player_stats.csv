@@ -1,0 +1,154 @@
+player,team,format,matches,runs,strike_rate,wickets,economy
+Virat Kohli,India,T20,118,4112,137.9,0,0.0
+Virat Kohli,India,ODI,145,7685,94.2,0,0.0
+Virat Kohli,India,Test,112,8420,55.6,0,0.0
+Rohit Sharma,India,T20,39,954,138.18,0,0.0
+Rohit Sharma,India,ODI,124,4496,104.74,0,0.0
+Rohit Sharma,India,Test,95,5598,46.66,0,0.0
+Shubman Gill,India,T20,89,3100,148.77,0,0.0
+Shubman Gill,India,ODI,119,5473,90.17,0,0.0
+Shubman Gill,India,Test,20,1401,49.51,0,0.0
+Suryakumar Yadav,India,T20,71,2432,168.4,0,0.0
+Cheteshwar Pujara,India,Test,55,2757,67.06,0,0.0
+Ravindra Jadeja,India,T20,36,767,140.05,33,6.98
+Ravindra Jadeja,India,ODI,35,1179,104.09,48,5.17
+Ravindra Jadeja,India,Test,90,3460,65.09,240,3.03
+Hardik Pandya,India,T20,49,1267,131.28,41,7.04
+Hardik Pandya,India,ODI,40,1427,113.99,41,5.28
+Jasprit Bumrah,India,T20,70,85,89.5,89,6.27
+Jasprit Bumrah,India,ODI,71,376,78.66,119,5.42
+Jasprit Bumrah,India,Test,105,1793,52.62,325,3.23
+Mohammed Siraj,India,T20,40,191,95.8,62,7.62
+Mohammed Siraj,India,ODI,53,502,93.29,92,4.67
+Mohammed Siraj,India,Test,22,424,47.63,64,3.41
+Kuldeep Yadav,India,T20,60,197,104.97,92,7.51
+Kuldeep Yadav,India,ODI,43,263,75.4,68,4.72
+Steve Smith,Australia,T20,79,3173,142.78,0,0.0
+Steve Smith,Australia,ODI,47,2125,86.55,0,0.0
+Steve Smith,Australia,Test,34,1701,49.52,0,0.0
+Travis Head,Australia,T20,33,1021,150.05,0,0.0
+Travis Head,Australia,ODI,62,3433,108.1,0,0.0
+Travis Head,Australia,Test,112,5463,65.47,0,0.0
+David Warner,Australia,T20,68,1769,144.09,0,0.0
+David Warner,Australia,ODI,122,6499,91.37,0,0.0
+David Warner,Australia,Test,42,2594,48.34,0,0.0
+Usman Khawaja,Australia,Test,101,6237,50.38,0,0.0
+Glenn Maxwell,Australia,T20,45,1060,151.8,46,6.4
+Glenn Maxwell,Australia,ODI,71,2117,91.36,72,6.08
+Mitchell Marsh,Australia,T20,64,1239,136.74,67,6.57
+Mitchell Marsh,Australia,ODI,123,3662,90.08,155,5.75
+Mitchell Marsh,Australia,Test,36,1675,72.72,65,3.17
+Pat Cummins,Australia,T20,57,158,118.0,66,7.42
+Pat Cummins,Australia,ODI,102,753,74.35,161,5.47
+Pat Cummins,Australia,Test,43,773,47.58,170,2.87
+Mitchell Starc,Australia,T20,77,210,93.99,93,7.37
+Mitchell Starc,Australia,ODI,54,470,68.22,92,4.39
+Mitchell Starc,Australia,Test,26,538,58.63,76,2.74
+Adam Zampa,Australia,T20,88,76,82.0,106,6.94
+Adam Zampa,Australia,ODI,110,867,84.18,188,5.71
+Nathan Lyon,Australia,Test,91,1330,56.83,380,2.69
+Joe Root,England,ODI,42,2037,93.92,0,0.0
+Joe Root,England,Test,113,5287,60.38,0,0.0
+Jos Buttler,England,T20,32,1000,140.55,0,0.0
+Jos Buttler,England,ODI,61,2331,99.02,0,0.0
+Harry Brook,England,T20,48,1393,137.24,0,0.0
+Harry Brook,England,ODI,86,4453,107.97,0,0.0
+Harry Brook,England,Test,103,8032,64.39,0,0.0
+Phil Salt,England,T20,55,1485,145.97,0,0.0
+Ben Stokes,England,T20,76,2176,134.61,53,7.26
+Ben Stokes,England,ODI,130,4493,96.56,158,5.7
+Ben Stokes,England,Test,91,4237,61.68,166,2.9
+Moeen Ali,England,T20,32,771,145.18,37,6.53
+Moeen Ali,England,ODI,104,3081,115.58,116,4.69
+Moeen Ali,England,Test,85,2870,54.46,197,3.31
+Jofra Archer,England,T20,50,221,122.66,67,7.35
+Jofra Archer,England,ODI,30,269,80.58,48,5.14
+Mark Wood,England,T20,53,171,113.65,61,6.89
+Mark Wood,England,ODI,110,1008,81.72,204,5.8
+Mark Wood,England,Test,19,274,61.96,85,2.57
+Adil Rashid,England,T20,108,140,102.4,122,6.85
+Adil Rashid,England,ODI,52,418,71.97,75,4.41
+Kane Williamson,New Zealand,T20,56,1716,133.84,0,0.0
+Kane Williamson,New Zealand,ODI,120,4879,111.55,0,0.0
+Kane Williamson,New Zealand,Test,87,3937,63.98,0,0.0
+Devon Conway,New Zealand,T20,38,1554,132.97,0,0.0
+Devon Conway,New Zealand,ODI,43,2164,88.35,0,0.0
+Devon Conway,New Zealand,Test,46,3159,50.48,0,0.0
+Daryl Mitchell,New Zealand,T20,58,1338,137.03,72,6.51
+Daryl Mitchell,New Zealand,ODI,111,3194,96.3,89,5.76
+Daryl Mitchell,New Zealand,Test,53,1884,60.6,130,3.2
+Mitchell Santner,New Zealand,T20,98,690,126.5,111,6.68
+Mitchell Santner,New Zealand,ODI,44,1021,114.49,59,5.42
+Trent Boult,New Zealand,T20,67,368,90.92,72,6.67
+Trent Boult,New Zealand,ODI,30,336,74.3,41,4.46
+Trent Boult,New Zealand,Test,89,1814,47.75,343,2.65
+Tim Southee,New Zealand,T20,50,359,124.05,74,8.1
+Tim Southee,New Zealand,ODI,28,152,95.73,49,4.96
+Tim Southee,New Zealand,Test,103,2070,57.46,335,3.29
+Matt Henry,New Zealand,ODI,38,268,69.16,58,4.62
+Matt Henry,New Zealand,Test,76,980,57.69,325,2.72
+Ish Sodhi,New Zealand,T20,44,193,96.14,46,7.83
+Quinton de Kock,South Africa,T20,69,2453,142.79,0,0.0
+Quinton de Kock,South Africa,ODI,98,4046,84.77,0,0.0
+Aiden Markram,South Africa,T20,58,1578,163.61,0,0.0
+Aiden Markram,South Africa,ODI,43,2026,93.68,0,0.0
+Aiden Markram,South Africa,Test,75,4875,57.25,0,0.0
+Temba Bavuma,South Africa,ODI,103,3933,85.24,0,0.0
+Temba Bavuma,South Africa,Test,86,6497,57.85,0,0.0
+Heinrich Klaasen,South Africa,T20,50,1528,130.59,0,0.0
+Heinrich Klaasen,South Africa,ODI,72,3435,102.57,0,0.0
+Marco Jansen,South Africa,T20,63,1455,148.67,56,7.93
+Marco Jansen,South Africa,ODI,100,2404,100.61,136,5.62
+Marco Jansen,South Africa,Test,42,1913,57.22,95,2.7
+Kagiso Rabada,South Africa,T20,56,183,116.43,76,6.71
+Kagiso Rabada,South Africa,ODI,81,611,74.41,124,5.74
+Kagiso Rabada,South Africa,Test,39,672,44.81,153,3.12
+Anrich Nortje,South Africa,T20,31,214,115.05,44,6.46
+Anrich Nortje,South Africa,ODI,50,259,69.39,94,5.28
+Keshav Maharaj,South Africa,ODI,34,260,94.58,55,5.45
+Keshav Maharaj,South Africa,Test,67,1000,43.86,262,2.51
+Babar Azam,Pakistan,T20,38,1444,136.1,0,0.0
+Babar Azam,Pakistan,ODI,119,5402,85.41,0,0.0
+Babar Azam,Pakistan,Test,35,2102,63.63,0,0.0
+Mohammad Rizwan,Pakistan,T20,65,2672,160.98,0,0.0
+Mohammad Rizwan,Pakistan,ODI,122,6542,95.95,0,0.0
+Mohammad Rizwan,Pakistan,Test,77,5745,62.36,0,0.0
+Fakhar Zaman,Pakistan,ODI,63,3184,107.52,0,0.0
+Shadab Khan,Pakistan,T20,87,2155,137.69,65,7.03
+Shadab Khan,Pakistan,ODI,64,1752,114.79,54,4.83
+Shaheen Afridi,Pakistan,T20,69,425,113.26,72,6.92
+Shaheen Afridi,Pakistan,ODI,94,726,69.87,168,4.92
+Shaheen Afridi,Pakistan,Test,92,1955,38.47,395,3.08
+Haris Rauf,Pakistan,T20,81,165,99.07,118,8.03
+Haris Rauf,Pakistan,ODI,78,648,90.04,137,5.74
+Naseem Shah,Pakistan,ODI,87,501,81.08,106,4.84
+Naseem Shah,Pakistan,Test,104,1994,55.38,440,3.42
+Pathum Nissanka,Sri Lanka,T20,93,2277,142.58,0,0.0
+Pathum Nissanka,Sri Lanka,ODI,33,1183,96.0,0,0.0
+Pathum Nissanka,Sri Lanka,Test,43,2006,54.34,0,0.0
+Kusal Mendis,Sri Lanka,T20,66,1985,160.55,0,0.0
+Kusal Mendis,Sri Lanka,ODI,136,5885,107.38,0,0.0
+Kusal Mendis,Sri Lanka,Test,115,7222,68.0,0,0.0
+Charith Asalanka,Sri Lanka,T20,33,1256,152.11,0,0.0
+Charith Asalanka,Sri Lanka,ODI,61,2342,84.57,0,0.0
+Wanindu Hasaranga,Sri Lanka,T20,68,670,131.8,108,6.79
+Wanindu Hasaranga,Sri Lanka,ODI,46,1361,91.43,63,5.3
+Angelo Mathews,Sri Lanka,ODI,62,2125,93.03,72,5.72
+Angelo Mathews,Sri Lanka,Test,34,1670,53.93,67,3.22
+Maheesh Theekshana,Sri Lanka,T20,59,322,121.32,72,8.25
+Maheesh Theekshana,Sri Lanka,ODI,50,230,88.72,82,4.46
+Matheesha Pathirana,Sri Lanka,T20,58,412,109.02,62,8.36
+Nicholas Pooran,West Indies,T20,30,907,143.85,0,0.0
+Nicholas Pooran,West Indies,ODI,94,4535,84.35,0,0.0
+Shai Hope,West Indies,T20,87,2253,163.55,0,0.0
+Shai Hope,West Indies,ODI,136,6000,88.28,0,0.0
+Kraigg Brathwaite,West Indies,Test,86,6610,51.94,0,0.0
+Andre Russell,West Indies,T20,86,1936,153.12,91,7.11
+Jason Holder,West Indies,T20,56,1547,132.43,69,6.94
+Jason Holder,West Indies,ODI,89,2769,108.05,89,5.34
+Jason Holder,West Indies,Test,61,2196,55.09,156,3.01
+Alzarri Joseph,West Indies,T20,55,293,105.67,61,6.5
+Alzarri Joseph,West Indies,ODI,77,609,90.74,130,5.33
+Alzarri Joseph,West Indies,Test,80,1142,38.41,264,2.9
+Akeal Hosein,West Indies,T20,62,210,114.2,64,6.54
+Akeal Hosein,West Indies,ODI,56,361,85.45,86,5.15
